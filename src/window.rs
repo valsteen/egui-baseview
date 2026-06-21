@@ -477,6 +477,7 @@ where
                     self.egui_input.events.push(egui::Event::MouseWheel {
                         unit,
                         delta,
+                        phase: egui::TouchPhase::Move,
                         modifiers: self.egui_input.modifiers,
                     });
                 }
